@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris — Spatial AI Companion",
+  "description": "Self-improving 3D WebXR AI companion with an evaluator-optimizer reasoning engine, persistent vector memory constellation, and autonomous persona evolution.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
